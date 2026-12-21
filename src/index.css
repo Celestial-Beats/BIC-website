@@ -579,6 +579,12 @@ body {
 .team-head { margin: 64px 0 22px; }
 .team-head .page-hero-title { margin-top: 0; }
 .team-head .page-hero-sub { margin-top: 12px; }
+.team-head .page-hero-sub { max-width: none; }
+@media (min-width: 601px) { .team-head .page-hero-sub { white-space: nowrap; } }
+.posts-medium-card { padding: 28px clamp(24px, 3vw, 36px); }
+.posts-medium-card .fc-title { margin-top: 8px !important; }
+.posts-medium-card p { max-width: 72ch; }
+
 
 /* ── BOARD CARDS (replace the old .board-grid rules with this) ── */
 .board-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
