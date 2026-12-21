@@ -68,6 +68,31 @@ export default function Defy() {
             <h2 className="font-sample-title">DeFy — Where Ideas Compete</h2>
             <p className="font-sample-description">24 hours. Two rounds. Ten finalists. BiC's Web3 × Entrepreneurship hackathon brings the brightest minds in VIT Chennai to build, pitch, and win.</p>
           </article>
+          <article className="font-sample font-sample--bebas">
+            <div className="font-sample-name">F · Bebas Neue</div>
+            <h2 className="font-sample-title">DeFy — Where Ideas Compete</h2>
+            <p className="font-sample-description">24 hours. Two rounds. Ten finalists. BiC's Web3 × Entrepreneurship hackathon brings the brightest minds in VIT Chennai to build, pitch, and win.</p>
+          </article>
+          <article className="font-sample font-sample--playfair">
+            <div className="font-sample-name">G · Playfair Display</div>
+            <h2 className="font-sample-title">DeFy — Where Ideas Compete</h2>
+            <p className="font-sample-description">24 hours. Two rounds. Ten finalists. BiC's Web3 × Entrepreneurship hackathon brings the brightest minds in VIT Chennai to build, pitch, and win.</p>
+          </article>
+          <article className="font-sample font-sample--space-mono">
+            <div className="font-sample-name">H · Space Mono</div>
+            <h2 className="font-sample-title">DeFy — Where Ideas Compete</h2>
+            <p className="font-sample-description">24 hours. Two rounds. Ten finalists. BiC's Web3 × Entrepreneurship hackathon brings the brightest minds in VIT Chennai to build, pitch, and win.</p>
+          </article>
+          <article className="font-sample font-sample--righteous">
+            <div className="font-sample-name">I · Righteous</div>
+            <h2 className="font-sample-title">DeFy — Where Ideas Compete</h2>
+            <p className="font-sample-description">24 hours. Two rounds. Ten finalists. BiC's Web3 × Entrepreneurship hackathon brings the brightest minds in VIT Chennai to build, pitch, and win.</p>
+          </article>
+          <article className="font-sample font-sample--abril">
+            <div className="font-sample-name">J · Abril Fatface</div>
+            <h2 className="font-sample-title">DeFy — Where Ideas Compete</h2>
+            <p className="font-sample-description">24 hours. Two rounds. Ten finalists. BiC's Web3 × Entrepreneurship hackathon brings the brightest minds in VIT Chennai to build, pitch, and win.</p>
+          </article>
         </div>
       </section>
 
