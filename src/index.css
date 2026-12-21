@@ -2,7 +2,7 @@
    BiC — ILLUMINATE Design System v2
    Finguard-inspired: dark, bold stats cards, smooth scroll
    ============================================================ */
-@import url('https://fonts.googleapis.com/css2?family=DM+Mono:ital,wght@0,300;0,400;0,500;1,300&family=Inter:wght@300;400;500;600&family=Manrope:wght@400;500;600;700;800&family=Syne:wght@400;600;700;800&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=DM+Mono:ital,wght@0,300;0,400;0,500;1,300&family=DM+Sans:wght@400;500;600;700;800&family=Inter:wght@300;400;500;600&family=Manrope:wght@400;500;600;700;800&family=Outfit:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Sora:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&family=Syne:wght@400;600;700;800&display=swap');
 
 /* ── TOKENS ─────────────────────────────────────────────── */
 :root {
@@ -912,4 +912,69 @@ body {
 }
 @media (max-width: 600px) {
   .footer-inner { align-items: flex-start; }
+}
+
+/* FONT COMPARISON SAMPLES — temporary, isolated to the DeFy page */
+.font-comparison {
+  margin: 0 0 72px;
+  padding: clamp(24px, 4vw, 40px);
+  border: 1px solid var(--border);
+  border-radius: var(--r-xl);
+  background: var(--surface);
+}
+.font-comparison-heading {
+  font-family: var(--mono);
+  color: var(--amber);
+  font-size: 10px;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  margin-bottom: 10px;
+}
+.font-comparison-intro {
+  color: var(--txt-2);
+  font-size: 13px;
+  line-height: 1.6;
+  margin-bottom: 24px;
+}
+.font-comparison-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+}
+.font-sample {
+  min-width: 0;
+  padding: clamp(18px, 2.5vw, 26px);
+  border: 1px solid var(--border);
+  border-radius: var(--r-lg);
+  background: rgba(255,255,255,0.02);
+}
+.font-sample-name {
+  font-family: var(--mono);
+  color: var(--amber);
+  font-size: 10px;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  margin-bottom: 14px;
+}
+.font-sample-title {
+  color: var(--txt);
+  font-size: clamp(25px, 3vw, 40px);
+  font-weight: 800;
+  line-height: 1.04;
+  letter-spacing: -0.035em;
+  margin-bottom: 12px;
+}
+.font-sample-description {
+  color: var(--txt-2);
+  font-family: var(--body);
+  font-size: 13px;
+  line-height: 1.65;
+}
+.font-sample--jakarta .font-sample-title { font-family: 'Plus Jakarta Sans', sans-serif; }
+.font-sample--outfit .font-sample-title { font-family: 'Outfit', sans-serif; }
+.font-sample--dm-sans .font-sample-title { font-family: 'DM Sans', sans-serif; }
+.font-sample--sora .font-sample-title { font-family: 'Sora', sans-serif; }
+.font-sample--space-grotesk .font-sample-title { font-family: 'Space Grotesk', sans-serif; }
+@media (max-width: 700px) {
+  .font-comparison-grid { grid-template-columns: 1fr; }
 }
