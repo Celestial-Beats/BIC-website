@@ -102,7 +102,7 @@ export default function Members() {
           <span className="section-tag">Core Team</span>
         </div>
         <h1 className="page-hero-title reveal-up">
-          The People<br />Who <em>Build</em> BiC
+          The People Who <em>Build</em> BiC
         </h1>
         <p className="page-hero-sub reveal-up">
           Every great idea needs obsessed people to execute it. Meet the core behind BiC.
