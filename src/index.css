@@ -2,7 +2,7 @@
    BiC — ILLUMINATE Design System v2
    Finguard-inspired: dark, bold stats cards, smooth scroll
    ============================================================ */
-@import url('https://fonts.googleapis.com/css2?family=Archivo+Black&family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&family=IBM+Plex+Sans:wght@600;700&family=Oswald:wght@500;600;700&family=Unbounded:wght@500;600;700&family=DM+Mono:ital,wght@0,300;0,400;0,500;1,300&family=Inter:wght@300;400;500;600&family=Manrope:wght@400;500;600;700;800&family=Syne:wght@400;600;700;800&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Abril+Fatface&family=Bebas+Neue&family=DM+Mono:ital,wght@0,300;0,400;0,500;1,300&family=Inter:wght@300;400;500;600&family=Manrope:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700;800&family=Righteous&family=Space+Mono:wght@400;700&family=Syne:wght@400;600;700;800&display=swap');
 
 /* ── TOKENS ─────────────────────────────────────────────── */
 :root {
@@ -975,6 +975,11 @@ body {
 .font-sample--archivo .font-sample-title { font-family: 'Archivo Black', sans-serif; font-weight: 400; letter-spacing: -0.045em; }
 .font-sample--plex .font-sample-title { font-family: 'IBM Plex Sans', sans-serif; font-weight: 700; letter-spacing: -0.035em; }
 .font-sample--unbounded .font-sample-title { font-family: 'Unbounded', sans-serif; font-weight: 600; letter-spacing: -0.06em; }
+.font-sample--bebas .font-sample-title { font-family: 'Bebas Neue', sans-serif; font-weight: 400; letter-spacing: 0.005em; }
+.font-sample--playfair .font-sample-title { font-family: 'Playfair Display', serif; font-weight: 700; letter-spacing: -0.035em; }
+.font-sample--space-mono .font-sample-title { font-family: 'Space Mono', monospace; font-weight: 700; letter-spacing: -0.055em; }
+.font-sample--righteous .font-sample-title { font-family: 'Righteous', sans-serif; font-weight: 400; letter-spacing: -0.035em; }
+.font-sample--abril .font-sample-title { font-family: 'Abril Fatface', serif; font-weight: 400; letter-spacing: -0.035em; }
 @media (max-width: 700px) {
   .font-comparison-grid { grid-template-columns: 1fr; }
 }
