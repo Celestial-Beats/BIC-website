@@ -580,7 +580,7 @@ body {
 .team-head .page-hero-title { margin-top: 0; }
 .team-head .page-hero-sub { margin-top: 12px; }
 .team-head .page-hero-sub { max-width: none; }
-@media (min-width: 601px) { .team-head .page-hero-sub { white-space: nowrap; } }
+@media (min-width: 761px) { .team-head .page-hero-sub { white-space: nowrap; } }
 
 /* Keep the team-page introduction on one line on desktop. */
 .members-page-hero .page-hero-sub {
@@ -1117,6 +1117,11 @@ body {
   .page-hero-sub {
     font-size: 15px;
     line-height: 1.6;
+  }
+
+  .events-section .reveal-up > .page-hero-title {
+    white-space: normal;
+    text-wrap: balance;
   }
 
   .navbar {
