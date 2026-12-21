@@ -33,7 +33,7 @@ export default function Posts() {
       {/* Page Hero */}
       <div className="page-hero">
         <span className="section-tag reveal-up">Library</span>
-        <h1 className="page-hero-title reveal-up">Learn From<br />The <em>Builders</em></h1>
+        <h1 className="page-hero-title reveal-up">Learn From The <em>Builders</em></h1>
         <p className="page-hero-sub reveal-up">
           Guides, explainers and write-ups from the club.
         </p>
