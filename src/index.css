@@ -221,7 +221,7 @@ body {
 
 /* big page header */
 .page-hero {
-  padding: clamp(120px,14vh,180px) 0 clamp(60px,7vh,100px);
+  padding: clamp(112px,12vh,152px) 0 clamp(40px,5vh,64px);
   position: relative; overflow: hidden;
 }
 .page-hero::before {
@@ -231,8 +231,8 @@ body {
   pointer-events: none;
 }
 .page-hero-title {
-  font-family: var(--disp); font-size: clamp(44px,7vw,96px);
-  font-weight: 800; line-height: 1.0; letter-spacing: -0.03em; color: var(--txt);
+  font-family: var(--disp); font-size: clamp(40px,6.2vw,84px);
+  font-weight: 800; line-height: 1.04; letter-spacing: -0.035em; color: var(--txt);
 }
 .page-hero-title em { font-style: normal; color: var(--amber); }
 .page-hero-sub {
@@ -244,12 +244,12 @@ body {
 .stats-banner {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
-  gap: 3px; margin-bottom: 80px;
+  gap: 3px; margin-bottom: 56px;
 }
 .stat-block {
   background: var(--surface);
   border: 1px solid var(--border);
-  padding: clamp(32px,4vw,56px) clamp(28px,3.5vw,48px);
+  padding: clamp(24px,3vw,40px) clamp(22px,2.8vw,36px);
   position: relative; overflow: hidden;
   transition: border-color 0.25s;
 }
@@ -308,7 +308,7 @@ body {
 
 .feature-card {
   background: var(--surface); border: 1px solid var(--border);
-  border-radius: var(--r-xl); padding: clamp(28px,3.5vw,44px);
+  border-radius: var(--r-xl); padding: clamp(22px,2.8vw,34px);
   position: relative; overflow: hidden;
   transition: all 0.28s cubic-bezier(0.4,0,0.2,1);
   cursor: default;
@@ -356,7 +356,7 @@ body {
 /* ── WIDE DARK CARD ──────────────────────────────────────── */
 .wide-card {
   background: var(--surface); border: 1px solid var(--border);
-  border-radius: var(--r-xl); padding: clamp(40px,5vw,72px);
+  border-radius: var(--r-xl); padding: clamp(28px,3.5vw,48px);
   position: relative; overflow: hidden; margin-bottom: 24px;
 }
 .wide-card.amber-glow::before {
@@ -542,7 +542,7 @@ body {
 .member-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(180px,1fr)); gap: 16px; }
 .member-card {
   background: var(--surface); border: 1px solid var(--border);
-  border-radius: var(--r-lg); padding: 22px; transition: all 0.22s;
+  border-radius: var(--r-lg); padding: 18px; transition: all 0.22s;
 }
 .member-card:hover { border-color: var(--border-hot); transform: translateY(-3px); }
 .member-avatar {
@@ -576,7 +576,7 @@ body {
 .member-role { font-family: var(--mono); font-size: 10px; color: var(--txt-3); letter-spacing: 0.06em; text-transform: uppercase; }
 
 /* ── TEAM: BOARD + DEPARTMENTS (paste right after the .member-role rule) ── */
-.team-head { margin: 80px 0 28px; }
+.team-head { margin: 64px 0 22px; }
 .team-head .page-hero-title { margin-top: 0; }
 .team-head .page-hero-sub { margin-top: 12px; }
 
@@ -610,7 +610,7 @@ body {
     linear-gradient(to bottom, transparent 55%, var(--surface) 100%),
     radial-gradient(ellipse at 50% 100%, rgba(245,166,35,0.22), transparent 65%);
 }
-.board-info { position: relative; z-index: 1; padding: 0 28px 28px; margin-top: -40px; }
+.board-info { position: relative; z-index: 1; padding: 0 22px 22px; margin-top: -40px; }
 .board-info .fc-eyebrow { margin-bottom: 10px; }
 .board-name {
   font-family: var(--disp); font-weight: 800; line-height: 1.15;
@@ -652,13 +652,13 @@ body {
 .dept-card-head {
   position: relative; width: 100%;
   display: flex; flex-direction: column; align-items: flex-start; gap: 4px;
-  padding: 28px; background: none; border: none;
+  padding: 22px; background: none; border: none;
   color: inherit; font: inherit; text-align: left; cursor: pointer;
 }
 .dept-card-head:focus-visible { outline: 2px solid var(--amber); outline-offset: -2px; border-radius: var(--r-xl); }
 
 .dept-emoji {
-  width: 64px; height: 64px; border-radius: 20px; margin-bottom: 16px;
+  width: 54px; height: 54px; border-radius: 17px; margin-bottom: 10px;
   display: flex; align-items: center; justify-content: center;
   font-size: 32px; line-height: 1;
   background: linear-gradient(135deg, rgba(245,166,35,0.14), rgba(139,92,246,0.14));
@@ -669,7 +669,7 @@ body {
 .dept-card.open .dept-emoji { transform: scale(1.05); }
 
 .dept-toggle {
-  position: absolute; top: 28px; right: 28px;
+  position: absolute; top: 22px; right: 22px;
   width: 32px; height: 32px; border-radius: 50%;
   border: 1px solid var(--border); color: var(--txt-2);
   display: flex; align-items: center; justify-content: center;
@@ -721,7 +721,7 @@ body {
 @media(max-width:768px){ .events-main-grid { grid-template-columns: 1fr; } }
 .event-card {
   background: var(--surface); border: 1px solid var(--border);
-  border-radius: var(--r-xl); padding: 36px;
+  border-radius: var(--r-xl); padding: 28px;
   transition: all 0.25s; position: relative; overflow: hidden;
 }
 .event-card::before {
