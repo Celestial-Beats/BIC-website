@@ -97,7 +97,7 @@ export default function Members() {
   return (
     <section className="members-section container" ref={sectionRef}>
       {/* Page Hero */}
-      <div className="page-hero">
+      <div className="page-hero members-page-hero">
         <div className="reveal-up">
           <span className="section-tag">Core Team</span>
         </div>
