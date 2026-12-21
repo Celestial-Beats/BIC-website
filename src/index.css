@@ -949,6 +949,11 @@ body {
   line-height: 1.58;
 }
 
+/* Keep secondary Events page headings on one line when space allows. */
+.events-section .reveal-up > .page-hero-title {
+  white-space: nowrap;
+}
+
 .defy-section .stats-banner,
 .events-section .stats-banner {
   margin-bottom: clamp(36px, 4vw, 48px);
