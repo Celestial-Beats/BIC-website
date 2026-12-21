@@ -2,7 +2,7 @@
    BiC — ILLUMINATE Design System v2
    Finguard-inspired: dark, bold stats cards, smooth scroll
    ============================================================ */
-@import url('https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Mono:ital,wght@0,300;0,400;0,500;1,300&family=Inter:wght@300;400;500;600&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=DM+Mono:ital,wght@0,300;0,400;0,500;1,300&family=Inter:wght@300;400;500;600&family=Manrope:wght@400;500;600;700;800&family=Syne:wght@400;600;700;800&display=swap');
 
 /* ── TOKENS ─────────────────────────────────────────────── */
 :root {
@@ -27,7 +27,8 @@
   --txt-2:       #9c9890;
   --txt-3:       #525050;
 
-  --disp:  'Syne', system-ui, sans-serif;
+  --disp:  'Manrope', system-ui, sans-serif;
+  --brand: 'Syne', system-ui, sans-serif;
   --mono:  'DM Mono', ui-monospace, monospace;
   --body:  'Inter', system-ui, sans-serif;
 
@@ -81,7 +82,7 @@ body {
   box-shadow: 0 12px 40px rgba(0,0,0,0.55), inset 0 1px 0 rgba(255,255,255,0.06), 0 0 0 1px rgba(245,166,35,0.04);
 }
 .island-logo {
-  font-family: var(--disp); font-weight: 800; font-size: 28px; line-height: 1;
+  font-family: var(--brand); font-weight: 800; font-size: 28px; line-height: 1;
   letter-spacing: 0.08em; color: var(--amber);
   padding: 10px 26px; border-radius: 99px;
   border: 1px solid rgba(245,166,35,0.25);
