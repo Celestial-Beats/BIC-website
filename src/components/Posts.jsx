@@ -55,12 +55,12 @@ export default function Posts() {
         </div>
       ) : (
         /* No articles hosted here yet — point people at the real publication. */
-        <div className="wide-card amber-glow reveal-up">
+        <div className="wide-card amber-glow posts-medium-card reveal-up">
           <div className="section-tag">↯ Read our writing</div>
           <div className="fc-title" style={{ fontSize: 'clamp(26px,3.5vw,40px)', marginTop: 12 }}>
             BiC on Medium
           </div>
-          <p style={{ color: 'var(--txt-2)', fontSize: 16, lineHeight: 1.65, maxWidth: '52ch', marginTop: 14 }}>
+          <p style={{ color: 'var(--txt-2)', fontSize: 16, lineHeight: 1.65, maxWidth: 'none', marginTop: 8 }}>
             Everything the club publishes — event recaps, explainers and member write-ups — lives on our
             Medium publication.
           </p>
@@ -70,7 +70,7 @@ export default function Posts() {
               href={MEDIUM.href}
               target="_blank"
               rel="noopener noreferrer"
-              style={{ marginTop: 20, display: 'inline-block' }}
+              style={{ marginTop: 12, display: 'inline-block' }}
             >
               Read on Medium ↗
             </a>
@@ -79,7 +79,7 @@ export default function Posts() {
       )}
 
       {/* Inline Feature Cards */}
-      <div className="feature-grid feature-grid-2 reveal-up" style={{ marginTop: 80 }}>
+      <div className="feature-grid feature-grid-2 reveal-up" style={{ marginTop: 48 }}>
         <div className="feature-card dark-amber">
           <div className="fc-eyebrow">Want to write?</div>
           <div className="fc-title">Share Your Knowledge</div>
