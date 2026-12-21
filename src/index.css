@@ -954,6 +954,11 @@ body {
   white-space: nowrap;
 }
 
+.events-section .reveal-up > .page-hero-sub {
+  width: 100%;
+  max-width: none;
+}
+
 .defy-section .stats-banner,
 .events-section .stats-banner {
   margin-bottom: clamp(36px, 4vw, 48px);
