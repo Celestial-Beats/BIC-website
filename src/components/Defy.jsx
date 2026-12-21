@@ -30,7 +30,7 @@ export default function Defy() {
       {/* Page Hero */}
       <div className="page-hero">
         <span className="section-tag reveal-up">Flagship Event</span>
-        <h1 className="page-hero-title reveal-up"><em>DeFy</em> —<br />Where Ideas Compete</h1>
+        <h1 className="page-hero-title reveal-up"><em>DeFy</em> — Where Ideas Compete</h1>
         <p className="page-hero-sub reveal-up">
           24 hours. Two rounds. Ten finalists. BiC's Web3 × Entrepreneurship hackathon brings the brightest minds in VIT Chennai to build, pitch, and win.
         </p>
