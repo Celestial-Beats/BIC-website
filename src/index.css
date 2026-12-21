@@ -943,7 +943,8 @@ body {
 
 .defy-page-hero .page-hero-sub,
 .events-section > .page-hero .page-hero-sub {
-  max-width: min(76ch, 100%);
+  width: 100%;
+  max-width: none;
   line-height: 1.58;
 }
 
