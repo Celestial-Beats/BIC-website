@@ -26,9 +26,9 @@ export default function Defy() {
   }, []);
 
   return (
-    <section className="container" ref={sectionRef} style={{ paddingBottom: 120 }}>
+    <section className="container defy-section" ref={sectionRef}>
       {/* Page Hero */}
-      <div className="page-hero">
+      <div className="page-hero defy-page-hero">
         <span className="section-tag reveal-up">Flagship Event</span>
         <h1 className="page-hero-title reveal-up"><em>DeFy</em> — Where Ideas Compete</h1>
         <p className="page-hero-sub reveal-up">
@@ -59,49 +59,53 @@ export default function Defy() {
       </div>
 
       {/* Next Edition Wide Card */}
-      <div className="wide-card amber-glow reveal-up" style={{ marginBottom: 24 }}>
-        <div className="wide-card-left">
-          <div className="section-tag">↯ {DEFY_NEXT.label}</div>
-          <div className="defy-hero-num">{DEFY_NEXT.title}<em>{DEFY_NEXT.year}</em></div>
-          <p style={{ color: 'var(--txt-2)', fontSize: 16, lineHeight: 1.65, maxWidth: '50ch', marginTop: 16 }}>
-            {DEFY_NEXT.blurb}
-          </p>
-          <div className="chips" style={{ marginTop: 20 }}>
-            {DEFY_NEXT.chips.map((c, i) => <span key={i} className="chip">{c}</span>)}
+      <div className="wide-card amber-glow event-feature-card reveal-up">
+        <div className="event-feature-layout">
+          <div className="wide-card-left">
+            <div className="section-tag">↯ {DEFY_NEXT.label}</div>
+            <div className="defy-hero-num">{DEFY_NEXT.title}<em>{DEFY_NEXT.year}</em></div>
+            <p className="event-feature-description">{DEFY_NEXT.blurb}</p>
+            <a
+              className="inline-link event-feature-link"
+              href={DEFY_NEXT.link.href}
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              {DEFY_NEXT.link.text}
+            </a>
           </div>
-          <a
-            className="inline-link"
-            href={DEFY_NEXT.link.href}
-            target="_blank"
-            rel="noopener noreferrer"
-            style={{ marginTop: 20, display: 'inline-block' }}
-          >
-            {DEFY_NEXT.link.text}
-          </a>
+          <aside className="event-feature-meta" aria-label="DeFy 2027 event details">
+            <div className="event-meta-label">Event details</div>
+            <div className="chips">
+              {DEFY_NEXT.chips.map((c, i) => <span key={i} className="chip">{c}</span>)}
+            </div>
+          </aside>
         </div>
       </div>
 
       {/* VOID — a separate hackathon run with OSPC, not a DeFy edition */}
-      <div className="wide-card reveal-up" style={{ marginBottom: 24 }}>
-        <div className="wide-card-left">
-          <div className="section-tag">↯ {VOID_EVENT.label}</div>
-          <div className="defy-hero-num">{VOID_EVENT.title}</div>
-          <div className="edition-when" style={{ marginTop: 8 }}>{VOID_EVENT.when}</div>
-          <p style={{ color: 'var(--txt-2)', fontSize: 16, lineHeight: 1.65, maxWidth: '60ch', marginTop: 16 }}>
-            {VOID_EVENT.blurb}
-          </p>
-          <div className="chips" style={{ marginTop: 20 }}>
-            {VOID_EVENT.chips.map((c, i) => <span key={i} className="chip">{c}</span>)}
+      <div className="wide-card event-feature-card reveal-up">
+        <div className="event-feature-layout">
+          <div className="wide-card-left">
+            <div className="section-tag">↯ {VOID_EVENT.label}</div>
+            <div className="defy-hero-num">{VOID_EVENT.title}</div>
+            <div className="edition-when event-feature-when">{VOID_EVENT.when}</div>
+            <p className="event-feature-description">{VOID_EVENT.blurb}</p>
+            <a
+              className="inline-link event-feature-link"
+              href={VOID_EVENT.link.href}
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              {VOID_EVENT.link.text}
+            </a>
           </div>
-          <a
-            className="inline-link"
-            href={VOID_EVENT.link.href}
-            target="_blank"
-            rel="noopener noreferrer"
-            style={{ marginTop: 20, display: 'inline-block' }}
-          >
-            {VOID_EVENT.link.text}
-          </a>
+          <aside className="event-feature-meta" aria-label="VOID event details">
+            <div className="event-meta-label">At a glance</div>
+            <div className="chips">
+              {VOID_EVENT.chips.map((c, i) => <span key={i} className="chip">{c}</span>)}
+            </div>
+          </aside>
         </div>
       </div>
 
