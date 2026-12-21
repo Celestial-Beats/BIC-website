@@ -581,6 +581,15 @@ body {
 .team-head .page-hero-sub { margin-top: 12px; }
 .team-head .page-hero-sub { max-width: none; }
 @media (min-width: 601px) { .team-head .page-hero-sub { white-space: nowrap; } }
+
+/* Keep the team-page introduction on one line on desktop. */
+.members-page-hero .page-hero-sub {
+  width: 100%;
+  max-width: none;
+}
+@media (min-width: 601px) {
+  .members-page-hero .page-hero-sub { white-space: nowrap; }
+}
 .posts-medium-card { padding: 28px clamp(24px, 3vw, 36px); }
 .posts-medium-card .fc-title { margin-top: 8px !important; }
 .posts-medium-card p { max-width: 72ch; }
