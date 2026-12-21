@@ -175,7 +175,6 @@ export default function Hero({ onNavigate }) {
         }
       });
       renderer.dispose();
-      renderer.forceContextLoss();
     };
   }, []);
 
