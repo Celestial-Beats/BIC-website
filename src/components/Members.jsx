@@ -6,6 +6,11 @@ import { IconBulb, IconUsers, IconGrid } from './Icons';
 import anviPhoto from '../assets/board/anvi.jpg';
 import srivatsPhoto from '../assets/board/srivats.jpg';
 import dakshPhoto from '../assets/board/daksh.jpg';
+import cedricPhoto from '../assets/team/cedric.jpg';
+import hasiniPhoto from '../assets/team/hasini.jpg';
+import ardhraPhoto from '../assets/team/ardhra.jpg';
+import sharanPhoto from '../assets/team/sharan.jpg';
+import advaithPhoto from '../assets/team/advaith.jpg';
 
 gsap.registerPlugin(ScrollTrigger);
 
@@ -31,52 +36,37 @@ const DEPT_INFO = {
     emoji: '🎪',
     title: 'Make it Happen',
     body: 'Coordinate DeFy, TechnoVIT and every BiC event from logistics to execution.',
-    points: [
-      'Plan and run flagship events like DeFy and the TechnoVIT lineup',
-      'Handle venues, schedules, volunteers and sponsor coordination',
-      'Own the on-ground experience, from the registration desk to the finale',
-    ],
   },
   Curation: {
     emoji: '🎬',
     title: 'Case Studies & Content',
     body: 'Curate case studies for Instagram — reels, carousels and the digital-marketing push behind them.',
-    points: [
-      'Break down real startups and business stories into short, shareable case studies',
-      'Produce reels and carousels for the club\'s Instagram',
-      'Drive the digital-marketing push behind every event and announcement',
-    ],
   },
   Design: {
     emoji: '🎨',
     title: 'Visual Identity',
     body: 'Own the look of BiC — from social assets to event branding. If it looks good, they made it.',
-    points: [
-      'Create posters, banners and social media creatives',
-      'Build the branding for events like DeFy and TechnoVIT',
-      'Keep BiC\'s visual identity consistent everywhere it shows up',
-    ],
   },
   'R&D': {
     emoji: '🔬',
     title: 'Research & Deep Dives',
     body: 'Runs "Know Your Entrepreneur," our founder-profile series, plus long-form blogs on startups, markets and business strategy.',
-    points: [
-      'Research and write the "Know Your Entrepreneur" founder profiles',
-      'Publish long-form blogs on startups, markets and business strategy',
-      'Dig into trends and ideas that feed the rest of the club\'s content',
-    ],
   },
   Software: {
     emoji: '💻',
     title: 'Build & Ship',
     body: 'Build projects, maintain the club website, and develop tools that make BiC run better.',
-    points: [
-      'Build and maintain the BiC website',
-      'Develop internal tools that make the club run smoother',
-      'Ship projects and prototypes with the rest of the team',
-    ],
   },
+};
+
+// Department lead photos, keyed by department. Whoever is listed as that
+// department's lead in clubData.js gets the photo, so keep the two in sync.
+const DEPT_PHOTOS = {
+  Software: advaithPhoto,
+  Design: hasiniPhoto,
+  Curation: ardhraPhoto,
+  Events: sharanPhoto,
+  'R&D': cedricPhoto,
 };
 
 const leadsFor = (dept) => CURRENT.filter((p) => p.role === `${dept} Lead`);
@@ -193,19 +183,21 @@ export default function Members() {
                 </span>
                 <span className="dept-num">{String(i + 1).padStart(2, '0')}</span>
                 <span className="dept-name">{dept}</span>
-                <span className="dept-lead-preview">Led by {leads.map((l) => l.name).join(' & ')}</span>
+                <span className="dept-lead-preview">
+                  {DEPT_PHOTOS[dept] && <img className="dept-lead-mini" src={DEPT_PHOTOS[dept]} alt="" />}
+                  Led by {leads.map((l) => l.name).join(' & ')}
+                </span>
               </button>
               <div className="dept-panel" id={`dept-panel-${i}`} inert={!open}>
                 <div className="dept-panel-inner">
                   <div className="dept-panel-body">
                     <div className="fc-title">{info.title}</div>
                     <p className="fc-body">{info.body}</p>
-                    <ul className="dept-points">
-                      {info.points.map((pt, k) => <li key={k}>{pt}</li>)}
-                    </ul>
                     {leads.map((lead, j) => (
                       <div key={j} className="dept-lead">
-                        <div className="member-avatar">{lead.name.charAt(0)}</div>
+                        {DEPT_PHOTOS[dept]
+                          ? <img className="dept-lead-photo" src={DEPT_PHOTOS[dept]} alt={lead.name} loading="lazy" />
+                          : <div className="member-avatar">{lead.name.charAt(0)}</div>}
                         <div>
                           <div className="member-name">{lead.name}</div>
                           <div className="member-role">{lead.role}</div>

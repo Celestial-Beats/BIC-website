@@ -8,14 +8,6 @@ const LABELS = {
   defy: 'DeFy',
   events: 'Events',
 };
-// Small accent emoji per page — kept muted in CSS so they never get loud.
-const EMOJI = {
-  home: '🏠',
-  posts: '📚',
-  members: '👥',
-  defy: '⚡',
-  events: '🎟️',
-};
 
 export default function Navbar({ activePage, onNavigate }) {
   return (
@@ -24,18 +16,18 @@ export default function Navbar({ activePage, onNavigate }) {
         <button className="island-logo" onClick={() => onNavigate('home')}>
           BiC
         </button>
-        {NAV_ITEMS.map(page => (
-          <button
-            key={page}
-            className={`nav-pill ${activePage === page ? 'active' : ''}`}
-            onClick={() => onNavigate(page)}
-            aria-label={LABELS[page]}
-            aria-current={activePage === page ? 'page' : undefined}
-          >
-            <span className="nav-emoji" aria-hidden="true">{EMOJI[page]}</span>
-            <span className="nav-label">{LABELS[page]}</span>
-          </button>
-        ))}
+        <div className="nav-links">
+          {NAV_ITEMS.map(page => (
+            <button
+              key={page}
+              className={`nav-pill ${activePage === page ? 'active' : ''}`}
+              onClick={() => onNavigate(page)}
+              aria-current={activePage === page ? 'page' : undefined}
+            >
+              {LABELS[page]}
+            </button>
+          ))}
+        </div>
       </div>
     </nav>
   );
